@@ -77,6 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     },
     sameAs: [
       "https://github.com/roh4n-13",
+      "https://www.linkedin.com/in/rohanmakwana/",
       "https://www.instagram.com/roh4n_.13/",
     ],
   };
