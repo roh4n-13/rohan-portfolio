@@ -21,7 +21,7 @@ export const profile = {
   university: "Gujarat University",
   graduation: "2029",
   positioning: "Aspiring Computer Scientist",
-  heroHeadline: ["BUILDING", "WHAT'S NEXT."],
+  heroHeadline: ["ROHAN MAKWANA", "WHAT'S NEXT."],
   heroCopy:
     "I'm Rohan — a BCA student exploring software, AI, and the art of building useful things.",
   aboutHeadline: ["CURIOUS BY NATURE.", "BUILT THROUGH EXPERIMENTS."],
