@@ -37,7 +37,7 @@ export const profile = {
   /** Availability signal shown in the hero and contact sections. */
   availability: "Open to fresher roles · Ahmedabad & remote",
   /** Set to a real profile URL when supplied; null = no LinkedIn CTA. */
-  linkedin: null as string | null,
+  linkedin: "https://www.linkedin.com/in/rohanmakwana/",
   interests: [
     "Full-stack web development",
     "AI-assisted development and AI tools",
