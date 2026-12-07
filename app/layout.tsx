@@ -65,6 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     "@type": "Person",
     name: "Rohan Makwana",
     url: "https://rohanmakwana.vercel.app",
+    image: "https://rohanmakwana.vercel.app/rohan-makwana.jpg",
     jobTitle: "Aspiring Computer Scientist",
     description:
       "BCA student in Ahmedabad, India, exploring software, AI, and the art of building useful things.",
@@ -76,7 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     },
     sameAs: [
       "https://github.com/roh4n-13",
-      "https://www.instagram.com/roh4n_11/",
+      "https://www.instagram.com/roh4n_.13/",
     ],
   };
   return (
