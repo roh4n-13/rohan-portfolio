@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { profile, timeline } from "@/data/profile";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
@@ -31,6 +32,13 @@ export default function About() {
 
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
+            <Image
+              src="/rohan-makwana.jpg"
+              alt="Rohan Makwana — BCA student in Ahmedabad"
+              width={160}
+              height={160}
+              className="mb-8 h-40 w-40 rounded-full object-cover"
+            />
             <p className="text-lg leading-relaxed text-ink/80 sm:text-xl">
               {profile.aboutCopy}
             </p>
